@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GUARDIAN — trading discipline for Mac</title>
+<meta name="description" content="A desktop app for traders: pre-trade checklist, risk limits, real edge in money and R, tilt guard and portfolio. Read-only. Your data stays on your Mac.">
+<meta property="og:title" content="GUARDIAN — trade your plan, not your emotions">
+<meta property="og:description" content="Pre-trade checklist, risk limits, real edge in $ and R, tilt guard and portfolio. Read-only, local, for Mac.">
+<meta property="og:image" content="img/today-en.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="img/icon.png" alt="" width="28" height="28"><span data-app>GUARDIAN</span></a>
+    <nav>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#principles" data-i18n="nav.principles">Principles</a>
+      <a href="#install" data-i18n="nav.install">Install</a>
+      <button type="button" class="lang" id="lang" data-i18n="lang.switch">Español</button>
+      <a class="btn small" href="#download" data-i18n="nav.download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero wrap" id="download">
+    <div class="copy">
+      <p class="kicker" data-i18n="hero.kicker">Trading discipline · journal · risk · portfolio</p>
+      <h1 data-i18n="hero.title">Trade your plan.<br>Not your emotions.</h1>
+      <p class="lead" data-i18n="hero.lead"></p>
+      <div class="dl">
+        <a class="btn big" id="dl-btn" href="#install" aria-disabled="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.2 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8-.1 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>
+          <span id="dl-label" data-i18n="dl.button">Download for Mac</span>
+        </a>
+        <p class="meta" id="dl-meta" data-i18n="dl.loading">Checking the latest version…</p>
+        <p class="meta links" id="dl-links" hidden>
+          <a id="dl-notes" href="#" data-i18n="dl.notes">Release notes</a> ·
+          <a id="dl-sum" href="#" data-i18n="dl.checksum">SHA-256</a> ·
+          <a id="dl-all" href="#" data-i18n="dl.fallback">See every version</a>
+        </p>
+      </div>
+      <p class="fine" data-i18n="hero.platform">macOS 12 or later · Intel and Apple chips · free beta</p>
+      <p class="fine strong" data-i18n="hero.never">Never trades for you. Never predicts the market.</p>
+    </div>
+  </section>
+
+  <section class="shots wrap" aria-labelledby="shots-title">
+    <h2 id="shots-title" class="sr" data-i18n="shots.title">The real app, with example data</h2>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" data-shot="today" data-i18n="shots.today" aria-selected="true">Today</button>
+      <button type="button" role="tab" data-shot="analytics" data-i18n="shots.analytics">Analytics</button>
+      <button type="button" role="tab" data-shot="risk" data-i18n="shots.risk">Risk</button>
+      <button type="button" role="tab" data-shot="checklist" data-i18n="shots.checklist">Checklist</button>
+      <button type="button" role="tab" data-shot="accounts" data-i18n="shots.accounts">Portfolio</button>
+      <button type="button" role="tab" data-shot="history" data-i18n="shots.history">History</button>
+    </div>
+    <figure class="frame">
+      <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      <img id="shot" src="img/today-en.jpg" alt="" width="1800" height="1172">
+      <figcaption data-i18n="shots.title">The real app, with example data</figcaption>
+    </figure>
+  </section>
+
+  <section class="features wrap" id="features">
+    <h2 data-i18n="f.title">Everything a disciplined trader checks, in one place</h2>
+    <div class="grid">
+      <article><span class="ico">✓</span><h3 data-i18n="f.check.t"></h3><p data-i18n="f.check.d"></p></article>
+      <article><span class="ico">◈</span><h3 data-i18n="f.risk.t"></h3><p data-i18n="f.risk.d"></p></article>
+      <article><span class="ico">R</span><h3 data-i18n="f.edge.t"></h3><p data-i18n="f.edge.d"></p></article>
+      <article><span class="ico">‖</span><h3 data-i18n="f.tilt.t"></h3><p data-i18n="f.tilt.d"></p></article>
+      <article><span class="ico">$</span><h3 data-i18n="f.portfolio.t"></h3><p data-i18n="f.portfolio.d"></p></article>
+      <article><span class="ico">⇣</span><h3 data-i18n="f.import.t"></h3><p data-i18n="f.import.d"></p></article>
+    </div>
+  </section>
+
+  <section class="principles wrap" id="principles">
+    <h2 data-i18n="p.title">Principles</h2>
+    <div class="cols">
+      <div><h3 data-i18n="p.local.t"></h3><p data-i18n="p.local.d"></p></div>
+      <div><h3 data-i18n="p.read.t"></h3><p data-i18n="p.read.d"></p></div>
+      <div><h3 data-i18n="p.honest.t"></h3><p data-i18n="p.honest.d"></p></div>
+    </div>
+  </section>
+
+  <section class="install wrap" id="install">
+    <h2 data-i18n="i.title">Install in one minute</h2>
+    <ol>
+      <li data-i18n="i.1"></li>
+      <li data-i18n="i.2"></li>
+      <li data-i18n="i.3"></li>
+    </ol>
+    <p class="fine" data-i18n="i.note"></p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p><span data-company>Vinagre Labs</span> · <span data-app>GUARDIAN</span></p>
+  <p class="fine" data-i18n="foot.disclaimer"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
